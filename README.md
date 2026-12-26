@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sunny--portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://sun-rise-dev.github.io/sunny-portfolio/)
 [![rag-gate Demo](https://img.shields.io/badge/Live_Demo-rag--gate-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sun-rise-dev.github.io/rag-gate/)
-[![oversight-gate Demo](https://img.shields.io/badge/Live_Demo-oversight--gate-16A34A?style=for-the-badge)](https://sun-rise-dev.github.io/oversight-gate/)
+[![agent-gate Demo](https://img.shields.io/badge/Live_Demo-agent--gate-16A34A?style=for-the-badge)](https://sun-rise-dev.github.io/agent-gate/)
 [![GitHub](https://img.shields.io/badge/GitHub-Sun--rise--dev-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sun-rise-dev)
 
 </div>
@@ -30,7 +30,7 @@ I build lightweight, zero-intrusion open-source tools covering every boundary wh
 flowchart LR
     S1["1. Pre-Install<br/><b>skill-guard</b><br/>Static Audit & Permissions"]
     S2["2. Pre-Launch<br/><b>rag-gate</b><br/>Acceptance & Sign-Off Gate"]
-    S3["3. Runtime<br/><b>oversight-gate</b><br/>Taint Tracking & Hooks"]
+    S3["3. Runtime<br/><b>agent-gate</b><br/>Taint Tracking & Hooks"]
     S4["4. Control Plane<br/><b>gateplane</b><br/>Dify / RAGFlow L3 Proxy"]
 
     S1 -->|"Safe Skills & MCP"| S2
@@ -68,8 +68,8 @@ flowchart LR
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/Sun-rise-dev/oversight-gate"><b>oversight-gate</b></a><br/>
-      <a href="https://github.com/Sun-rise-dev/oversight-gate/actions/workflows/ci.yml"><img src="https://github.com/Sun-rise-dev/oversight-gate/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+      <a href="https://github.com/Sun-rise-dev/agent-gate"><b>agent-gate</b></a><br/>
+      <a href="https://github.com/Sun-rise-dev/agent-gate/actions/workflows/ci.yml"><img src="https://github.com/Sun-rise-dev/agent-gate/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
     </td>
     <td>
       <b>Runtime Oversight</b><br/>
@@ -79,9 +79,9 @@ flowchart LR
       Stateful neuro-symbolic runtime security oversight CLI, <b>Claude Code Hook</b>, and MCP <code>stdio</code> proxy. Three-tier <code>ALLOW / ASK / DENY</code> cascading circuit defending against multi-step indirect prompt injection (IPI) and malicious supply-chain installs via Google <code>deps.dev</code>.
     </td>
     <td>
-      <a href="https://github.com/Sun-rise-dev/oversight-gate">Repo</a> · <a href="https://github.com/Sun-rise-dev/oversight-gate/blob/main/README_CN.md">中文文档</a><br/>
-      <a href="https://sun-rise-dev.github.io/oversight-gate/">Live Demo</a> · <a href="https://sun-rise-dev.github.io/oversight-gate/en/bench.html">Benchmark</a><br/>
-      <a href="https://sun-rise-dev.github.io/oversight-gate/zh/attack_report.html">污点图报告</a>
+      <a href="https://github.com/Sun-rise-dev/agent-gate">Repo</a> · <a href="https://github.com/Sun-rise-dev/agent-gate/blob/main/README_CN.md">中文文档</a><br/>
+      <a href="https://sun-rise-dev.github.io/agent-gate/">Live Demo</a> · <a href="https://sun-rise-dev.github.io/agent-gate/en/bench.html">Benchmark</a><br/>
+      <a href="https://sun-rise-dev.github.io/agent-gate/zh/attack_report.html">污点图报告</a>
     </td>
   </tr>
   <tr>
