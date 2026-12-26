@@ -6,10 +6,10 @@
 
 *Private LLM Deployment · Deterministic Guardrails · Runtime Agent Governance*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sunny--portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://sun-rise-dev.github.io/sunny-portfolio/)
-[![rag-gate Demo](https://img.shields.io/badge/Live_Demo-rag--gate-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sun-rise-dev.github.io/rag-gate/)
-[![agent-gate Demo](https://img.shields.io/badge/Live_Demo-agent--gate-16A34A?style=for-the-badge)](https://sun-rise-dev.github.io/agent-gate/)
-[![GitHub](https://img.shields.io/badge/GitHub-Sun--rise--dev-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sun-rise-dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sunny--portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://sunny-sec.github.io/sunny-portfolio/)
+[![rag-gate Demo](https://img.shields.io/badge/Live_Demo-rag--gate-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sunny-sec.github.io/rag-gate/)
+[![agent-gate Demo](https://img.shields.io/badge/Live_Demo-agent--gate-16A34A?style=for-the-badge)](https://sunny-sec.github.io/agent-gate/)
+[![GitHub](https://img.shields.io/badge/GitHub-sunny--sec-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sunny-sec)
 
 </div>
 
@@ -51,8 +51,8 @@ flowchart LR
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/Sun-rise-dev/gateplane"><b>gateplane</b></a><br/>
-      <a href="https://github.com/Sun-rise-dev/gateplane/actions/workflows/ci.yml"><img src="https://github.com/Sun-rise-dev/gateplane/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+      <a href="https://github.com/sunny-sec/gateplane"><b>gateplane</b></a><br/>
+      <a href="https://github.com/sunny-sec/gateplane/actions/workflows/ci.yml"><img src="https://github.com/sunny-sec/gateplane/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
     </td>
     <td>
       <b>L3 Control Plane</b><br/>
@@ -62,14 +62,14 @@ flowchart LR
       Zero-intrusion KnowledgeOps & runtime governance control plane (<code>:8900</code>) for self-hosted <b>Dify & RAGFlow</b> — release gate, northbound chat proxy (RBAC + PII masking), southbound MCP gateway (taint tracking + Feishu HITL), and SHA-256 tamper-evident audit ledger.
     </td>
     <td>
-      <a href="https://github.com/Sun-rise-dev/gateplane">Repo</a> · <a href="https://github.com/Sun-rise-dev/gateplane/blob/main/README_CN.md">中文文档</a><br/>
-      <a href="https://github.com/Sun-rise-dev/gateplane/blob/main/docs/ARCHITECTURE.md">Architecture</a>
+      <a href="https://github.com/sunny-sec/gateplane">Repo</a> · <a href="https://github.com/sunny-sec/gateplane/blob/main/README_CN.md">中文文档</a><br/>
+      <a href="https://github.com/sunny-sec/gateplane/blob/main/docs/ARCHITECTURE.md">Architecture</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/Sun-rise-dev/agent-gate"><b>agent-gate</b></a><br/>
-      <a href="https://github.com/Sun-rise-dev/agent-gate/actions/workflows/ci.yml"><img src="https://github.com/Sun-rise-dev/agent-gate/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+      <a href="https://github.com/sunny-sec/agent-gate"><b>agent-gate</b></a><br/>
+      <a href="https://github.com/sunny-sec/agent-gate/actions/workflows/ci.yml"><img src="https://github.com/sunny-sec/agent-gate/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
     </td>
     <td>
       <b>Runtime Oversight</b><br/>
@@ -79,15 +79,15 @@ flowchart LR
       Stateful neuro-symbolic runtime security oversight CLI, <b>Claude Code Hook</b>, and MCP <code>stdio</code> proxy. Three-tier <code>ALLOW / ASK / DENY</code> cascading circuit defending against multi-step indirect prompt injection (IPI) and malicious supply-chain installs via Google <code>deps.dev</code>.
     </td>
     <td>
-      <a href="https://github.com/Sun-rise-dev/agent-gate">Repo</a> · <a href="https://github.com/Sun-rise-dev/agent-gate/blob/main/README_CN.md">中文文档</a><br/>
-      <a href="https://sun-rise-dev.github.io/agent-gate/">Live Demo</a> · <a href="https://sun-rise-dev.github.io/agent-gate/en/bench.html">Benchmark</a><br/>
-      <a href="https://sun-rise-dev.github.io/agent-gate/zh/attack_report.html">污点图报告</a>
+      <a href="https://github.com/sunny-sec/agent-gate">Repo</a> · <a href="https://github.com/sunny-sec/agent-gate/blob/main/README_CN.md">中文文档</a><br/>
+      <a href="https://sunny-sec.github.io/agent-gate/">Live Demo</a> · <a href="https://sunny-sec.github.io/agent-gate/en/bench.html">Benchmark</a><br/>
+      <a href="https://sunny-sec.github.io/agent-gate/zh/attack_report.html">污点图报告</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/Sun-rise-dev/rag-gate"><b>rag-gate</b></a><br/>
-      <a href="https://github.com/Sun-rise-dev/rag-gate/actions/workflows/ci.yml"><img src="https://github.com/Sun-rise-dev/rag-gate/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+      <a href="https://github.com/sunny-sec/rag-gate"><b>rag-gate</b></a><br/>
+      <a href="https://github.com/sunny-sec/rag-gate/actions/workflows/ci.yml"><img src="https://github.com/sunny-sec/rag-gate/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
     </td>
     <td>
       <b>Pre-Launch Gate</b><br/>
@@ -97,14 +97,14 @@ flowchart LR
       Deterministic acceptance & risk gate CLI for enterprise RAG/Agents — zero-LLM L1 redlines (RBAC isolation, CN+Global PII checksum/Luhn redaction, grounding, unknown refusal), <code>PrivacyEgressGuard</code> for cloud L2 judges, and zero-CDN interactive <code>GO / NO-GO / PENDING_REVIEW</code> HTML sign-off.
     </td>
     <td>
-      <a href="https://github.com/Sun-rise-dev/rag-gate">Repo</a> · <a href="https://github.com/Sun-rise-dev/rag-gate/blob/main/README_CN.md">中文文档</a><br/>
-      <a href="https://sun-rise-dev.github.io/rag-gate/">Live Demo</a>
+      <a href="https://github.com/sunny-sec/rag-gate">Repo</a> · <a href="https://github.com/sunny-sec/rag-gate/blob/main/README_CN.md">中文文档</a><br/>
+      <a href="https://sunny-sec.github.io/rag-gate/">Live Demo</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://github.com/Sun-rise-dev/skill-guard"><b>skill-guard</b></a><br/>
-      <a href="https://github.com/Sun-rise-dev/skill-guard/actions/workflows/ci.yml"><img src="https://github.com/Sun-rise-dev/skill-guard/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+      <a href="https://github.com/sunny-sec/skill-guard"><b>skill-guard</b></a><br/>
+      <a href="https://github.com/sunny-sec/skill-guard/actions/workflows/ci.yml"><img src="https://github.com/sunny-sec/skill-guard/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
     </td>
     <td>
       <b>Pre-Install Audit</b><br/>
@@ -114,7 +114,7 @@ flowchart LR
       Zero-dependency static security auditor & permission manifest generator for AI Agent Skills (<code>SKILL.md</code>), Cursor Rules (<code>.mdc</code>), and MCP configs — runs 100% locally with zero network requests to catch secret leaks, <code>curl | bash</code>, and evasion prompts before install.
     </td>
     <td>
-      <a href="https://github.com/Sun-rise-dev/skill-guard">Repo</a> · <a href="https://github.com/Sun-rise-dev/skill-guard/blob/main/README_zh.md">中文文档</a>
+      <a href="https://github.com/sunny-sec/skill-guard">Repo</a> · <a href="https://github.com/sunny-sec/skill-guard/blob/main/README_zh.md">中文文档</a>
     </td>
   </tr>
 </table>
@@ -126,7 +126,7 @@ flowchart LR
 
 ```bash
 # 1. Audit all globally installed Agent Skills & MCP configs locally
-npx github:Sun-rise-dev/skill-guard --global
+npx github:sunny-sec/skill-guard --global
 
 # 2. Run the built-in enterprise RAG acceptance sandbox
 uvx rag-gate demo --lang zh --scenario baseline
@@ -167,7 +167,7 @@ uvx rag-gate demo --lang zh --scenario baseline
 
 <div align="center">
 
-📖 **Portfolio & Enterprise Case Studies** → [sun-rise-dev.github.io/sunny-portfolio](https://sun-rise-dev.github.io/sunny-portfolio/)
+📖 **Portfolio & Enterprise Case Studies** → [sunny-sec.github.io/sunny-portfolio](https://sunny-sec.github.io/sunny-portfolio/)
 
 <sub>Ship AI that survives audits — not just demos.</sub>
 
